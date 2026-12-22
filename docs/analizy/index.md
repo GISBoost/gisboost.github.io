@@ -13,6 +13,14 @@ lista. Kod i dane pośrednie są publiczne w repozytorium
 
 <div class="cards" markdown="1">
 
+<div class="card" markdown="1">
+### Krańcówka Wrapped 2026
+
+Twój rok w łódzkiej komunikacji: jak naprawdę jeździł Twój kurs i jak jeździła cała Łódź.
+
+[Sprawdź swój kurs →](https://gisboost.github.io/krancowka-wrapped/){: .stretched-link }
+</div>
+
 <div class="card card-all" markdown="1">
 ### Wszystkie analizy i mapy
 

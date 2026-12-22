@@ -31,6 +31,16 @@ description: Otwarte narzędzia GIS do analizy transportu publicznego (easy-OTP,
 </script>
 </head>
 
+<div class="kw">
+<div class="kw-txt">
+<p class="kw-eye">Nowość · grudzień 2026</p>
+<p class="kw-h">Krańcówka Wrapped <span>2026</span></p>
+<p class="kw-p">Twój rok w łódzkiej komunikacji. Wybierz linię, przystanek i godzinę, a zobaczysz, jak naprawdę jeździł Twój kurs. Albo zobacz wyniki całej Łodzi: ponad 20 mln przyjazdów z 124 dni nagrań.</p>
+<p class="kw-cta"><a class="kw-btn" href="https://gisboost.github.io/krancowka-wrapped/">Sprawdź swój kurs →</a> <a class="kw-btn kw-dark" href="https://gisboost.github.io/krancowka-wrapped/miasto/">Zobacz całą Łódź →</a></p>
+</div>
+<svg class="kw-loop" viewBox="0 0 400 240" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="M-10 30H280a90 90 0 0 1 0 180H-10" stroke="#EFE8D8"/><path d="M-10 62H280a58 58 0 0 1 0 116H-10" stroke="#EAB141"/><path d="M-10 94H280a26 26 0 0 1 0 52H-10" stroke="#1E1D26"/></svg>
+</div>
+
 <div class="cards banner" markdown="1">
 
 <div class="card" markdown="1">
